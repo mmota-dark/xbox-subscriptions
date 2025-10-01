@@ -43,6 +43,10 @@ O dashboard apresenta:
 
 ---
 
+![imagem](Imagem_dash.png)
+
+---
+
 ## 🛠️ Ferramentas Utilizadas  
 - **Microsoft Excel 2016**  
   - Tabelas Dinâmicas  
@@ -52,7 +56,10 @@ O dashboard apresenta:
 
 ---
 
-## 🚀 Link do Dashboard:
+## 🚀 Link do arquivo:
+[LinkArquivo](https://github.com/mmota-dark/xbox-subscriptions/blob/main/XBOX%20Subscription%20Sales_2024.xlsx)
+
+
 
 
 
